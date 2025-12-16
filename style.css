@@ -1,0 +1,173 @@
+/* ===============================
+   RESET & COMMON
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.navbar nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+  background: #f7f7f7;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  max-width: 900px;
+  margin: auto;
+  font-weight: 500;
+}
+
+.hero p {
+  margin: 20px auto;
+  max-width: 600px;
+  color: #555;
+  font-size: 15px;
+}
+
+.hero button {
+  padding: 14px 32px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===============================
+   BESTSELLERS
+================================ */
+.bestsellers {
+  padding: 80px 60px;
+}
+
+.bestsellers h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h4 {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.card p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.card p span {
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 10px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background: #f2f2f2;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  margin-top: 60px;
+}
+
+/* ===============================
+   MOBILE CSS
+================================ */
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .navbar nav {
+    margin-top: 10px;
+  }
+
+  .navbar nav a {
+    margin: 0 10px;
+    font-size: 13px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 80px 15px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  /* Bestsellers */
+  .bestsellers {
+    padding: 50px 20px;
+  }
+
+  .bestsellers h2 {
+    font-size: 22px;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 13px;
+  }
+}
